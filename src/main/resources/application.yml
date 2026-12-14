@@ -1,9 +1,15 @@
 server:
   port: 8091
 
-springfox:
-  title: '@title@'
-  version: '@version@'
+spring:
+  application:
+    name: '@title@'
+    version: '@version@'
+
+management:
+  endpoints:
+    web:
+      base-path: /
 
 base-url: https://beta.felleskomponent.no/profilbilde/provider
 fint:

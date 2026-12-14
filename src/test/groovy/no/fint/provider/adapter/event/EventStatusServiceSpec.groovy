@@ -3,7 +3,7 @@ package no.fint.provider.adapter.event
 import no.fint.event.model.DefaultActions
 import no.fint.event.model.Event
 import no.fint.event.model.Status
-import no.fint.provider.adapter.FintAdapterProps
+
 import no.fint.provider.profilbilde.SupportedActions
 import org.springframework.http.HttpEntity
 import org.springframework.http.HttpMethod

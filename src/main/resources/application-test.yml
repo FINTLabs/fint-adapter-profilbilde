@@ -1,7 +1,3 @@
-security:
- basic:
-  enabled: false
-
 fint:
  adapter:
   organizations: mock.no
@@ -9,7 +5,7 @@ fint:
   status-endpoint: http://localhost:8081/provider/status
   response-endpoint: http://localhost:8081/provider/response
   profilbilde:
-   basedir: /Users/noasgnil/Documents/Git/fint-adapter-profilbilde/images
+   basedir: ./images
    root: http://10.0.75.1:8091
 
  oauth:

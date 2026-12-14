@@ -13,7 +13,6 @@ import no.fint.model.resource.Link;
 import no.fint.model.resource.profilbilde.ProfilbildeResource;
 import no.fint.provider.profilbilde.EntityNotFoundException;
 import no.fint.provider.profilbilde.behaviour.Behaviour;
-import no.fint.provider.profilbilde.service.Handler;
 import no.fint.provider.profilbilde.service.IdentifikatorFactory;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -22,7 +21,7 @@ import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Repository;
 import org.springframework.web.util.UriComponentsBuilder;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 import java.io.IOException;

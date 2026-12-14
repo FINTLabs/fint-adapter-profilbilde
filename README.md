@@ -1,5 +1,14 @@
 # FINT Profilbilde Adapter
 
+## Local development
+
+Use Java 17 and run `./gradlew build` to test and package the adapter. Run
+`./gradlew bootRun --args='--spring.profiles.active=test'` to use the sample
+images and disable OAuth locally. The health endpoint is `/health` and Swagger
+UI is available at `/swagger-ui.html`.
+
+Provider event intake is pending the Core 2 migration.
+
 ## Releases
 
 Run **CD** from GitHub Actions and enter the app version and information model
